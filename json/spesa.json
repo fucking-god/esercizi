@@ -13,5 +13,10 @@
         "Nome": "Insalata",
         "Quantita": 3,
         "Prezzo": 20.0
+    },
+    {
+        "Nome": "Riso",
+        "Quantita": 30,
+        "Prezzo": 10.0
     }
 ]
