@@ -1,0 +1,16 @@
+  [
+        {
+            "question": "Chi ha creato Python?",
+            "answers": [
+                "Linus Torvalds", "Guido van Rossum", "Steve Jobs"
+            ],
+            "correct_index": 1
+        },
+        {
+            "question": "Chi ha creato Python?",
+            "answers": [
+                "Linus Torvalds", "Guido van Rossum", "Steve Jobs"
+            ],
+            "correct_index": 1
+        }
+    ]

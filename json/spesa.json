@@ -1,0 +1,17 @@
+[
+    {
+        "Nome": "Pane",
+        "Quantita": 5,
+        "Prezzo": 10.0
+    },
+    {
+        "Nome": "Cioccolato",
+        "Quantita": 10,
+        "Prezzo": 5.0
+    },
+    {
+        "Nome": "Insalata",
+        "Quantita": 3,
+        "Prezzo": 20.0
+    }
+]
